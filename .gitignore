@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# Build / output
+out/
+build/
+dist/
+*.egg-info/
+
+# Databases / dumps
+*.db
+*.sqlite3
+
+# Tooling / IDE
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+.DS_Store
